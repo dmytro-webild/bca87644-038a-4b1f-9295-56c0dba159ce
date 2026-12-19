@@ -121,9 +121,16 @@ const PricingScopeColumns = ({
                 }}
                 className="kit-card flex h-full flex-col p-[clamp(1.25rem,1.8vw,1.5rem)] [container-type:inline-size]"
               >
+                <div className="mb-4 overflow-hidden rounded-xl border border-white/10 aspect-[16/7]">
+                  <img
+                    src="photo://happy small business owner contractor checking smartphone website"
+                    alt="Satisfied small business owner"
+                    className="size-full object-cover"
+                  />
+                </div>
                 <h3 className="text-balance text-[length:var(--text-h3)] leading-[1.1] [overflow-wrap:anywhere]">{item.title}</h3>
-                {item.description && <p className="mt-[1rem] text-[length:var(--text-body)] leading-[1.5] text-muted-foreground">{item.description}</p>}
-                <p className="mt-[clamp(2rem,3vw,3rem)] whitespace-nowrap text-[length:min(var(--text-h2),17cqi)] leading-[1] tracking-[var(--heading-tracking)]">{item.price}</p>
+                {item.description && <p className="mt-[0.75rem] text-[length:var(--text-body)] leading-[1.5] text-muted-foreground">{item.description}</p>}
+                <p className="mt-[clamp(1.5rem,2.5vw,2.5rem)] whitespace-nowrap text-[length:min(var(--text-h2),17cqi)] leading-[1] tracking-[var(--heading-tracking)]">{item.price}</p>
                 {item.period && <p className="mt-[0.75rem] whitespace-nowrap font-[family-name:var(--font-label)] text-[length:var(--text-label)] uppercase leading-[1.5] text-muted-foreground">{item.period}</p>}
                 {item.specs && item.specs.length > 0 && (
                   <ul className="mt-[clamp(1.75rem,2.5vw,2.5rem)] flex flex-col gap-[1.5rem] border-t border-border pt-[1.5rem]">

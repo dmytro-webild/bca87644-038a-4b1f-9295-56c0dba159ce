@@ -28,38 +28,38 @@ interface LiquidGlassCarouselProps {
 
 const defaultItems: LiquidGlassItem[] = [
   {
-    image: "https://img.b2bpic.net/free-vector/colored-flat-water-filter-illustration_1284-56224.jpg",
+    image: "photo://plumbing contractor fixing water pipes under kitchen sink",
     title: "Plumbing Services",
     subtitle: "Emergency & Local Search Dominance",
-    alt: "Colored flat water filter illustration",
+    alt: "Plumbing contractor fixing water pipes",
     href: "#pricing",
   },
   {
-    image: "https://img.b2bpic.net/free-photo/long-shot-men-working-together-roof_23-2149343674.jpg",
+    image: "photo://roofing team installing shingles on modern home roof",
     title: "Roofing Specialists",
     subtitle: "Instant Mobile Estimate Lead Capture",
-    alt: "Long shot men working together on roof",
+    alt: "Roofing specialists working on a house roof",
     href: "#pricing",
   },
   {
-    image: "https://images.pexels.com/photos/3184291/pexels-photo-3184291.jpeg?auto=compress&cs=tinysrgb&w=1920",
+    image: "photo://hvac technician servicing central air conditioner unit",
     title: "HVAC & Electrical",
     subtitle: "Mobile Fast Emergency Call Interface",
-    alt: "hvac electrical service website on smartphone",
+    alt: "HVAC technician servicing AC unit",
     href: "#pricing",
   },
   {
-    image: "https://img.b2bpic.net/free-photo/floral-print-hand-gloves-black-dirt-succulent-plants-gardening-equipments-wooden-desk_23-2148044544.jpg",
+    image: "photo://landscaping team creating modern garden patio and lawn",
     title: "Landscaping & Lawn",
     subtitle: "High-Converting Portfolio Galleries",
-    alt: "Floral print hand gloves; black dirt; succulent plants and gardening equipments over wooden desk",
+    alt: "Landscaping team designing garden and lawn",
     href: "#pricing",
   },
   {
-    image: "https://img.b2bpic.net/free-photo/engineering-guy-working-about-project-construction-site_53876-30161.jpg",
+    image: "photo://construction contractor holding digital tablet on modern building site",
     title: "General Contractors",
     subtitle: "48-Hour High-Impact Mobile Build",
-    alt: "Engineering guy working about the project at construction site",
+    alt: "Construction contractor on site with tablet",
     href: "#pricing",
   },
 ];
@@ -204,7 +204,7 @@ const backgroundOf = (element: HTMLElement) => {
     if (color && color !== "transparent" && color !== "rgba(0, 0, 0, 0)") return color;
     node = node.parentElement;
   }
-  return "#eef0f3";
+  return "#020305";
 };
 
 const LiquidGlassCarousel = ({

@@ -12,14 +12,14 @@
 :root {
   --primary-cta: #fefefe;
   --primary-cta-text: #000000;
-  --secondary-cta: #141414;
+  --secondary-cta: #0c0e15;
   --secondary-cta-text: #fefefe;
   --background-accent: #3d6bff;
 
-  --btn-hover: #eef0f3;
-  --background: #000000;
+  --btn-hover: #171b29;
+  --background: #020305;
   --foreground: #fefefe;
-  --card: #141414;
+  --card: #07090e;
   --card-foreground: var(--foreground);
   --popover: var(--card);
   --popover-foreground: var(--foreground);
@@ -27,7 +27,7 @@
   --primary-foreground: var(--primary-cta-text);
   --secondary: var(--secondary-cta);
   --secondary-foreground: var(--secondary-cta-text);
-  --muted: #141414;
+  --muted: #07090e;
   --muted-foreground: #9a9a9a;
   --accent: var(--background-accent);
   --accent-foreground: #000000;
@@ -35,16 +35,16 @@
   --deep-foreground: #fefefe;
   --destructive: #e5484d;
   --destructive-foreground: #161616;
-  --border: #1e1e1e;
-  --input: #333333;
+  --border: #141722;
+  --input: #1a1e2d;
   --ring: var(--primary-cta);
   --tint-1: #1f3680;
   --tint-2: #152559;
   --tint-3: #0c1533;
   --glow: #8ea5f2;
-  --glass: #f8f9fb;
+  --glass: #05060a;
   --accent-glass: #2447d6e8;
-  --model-tone: light;
+  --model-tone: dark;
 
   --font-heading: "Syne", "Helvetica Neue", Helvetica, Arial, sans-serif;
   --font-body: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;

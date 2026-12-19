@@ -85,23 +85,33 @@ export default function HomePage() {
           items={[
             {
               title: "Plumbers",
-              description: "High-conversion sites engineered for local search dominance and quick emergency calls."
+              description: "High-conversion sites engineered for local search dominance and quick emergency calls.",
+              image: "photo://plumbing contractor fixing water pipes under kitchen sink",
+              imageAlt: "Plumbing service website mockup"
             },
             {
               title: "Roofers",
-              description: "Lead-capturing layouts optimized for booking estimates directly from mobile devices."
+              description: "Lead-capturing layouts optimized for booking estimates directly from mobile devices.",
+              image: "photo://roofing team installing shingles on modern home roof",
+              imageAlt: "Roofing contractor website preview"
             },
             {
               title: "HVAC & Electrical",
-              description: "Mobile-fast interfaces to ensure your clients reach you when they need help immediately."
+              description: "Mobile-fast interfaces to ensure your clients reach you when they need help immediately.",
+              image: "photo://hvac technician servicing central air conditioner unit",
+              imageAlt: "HVAC technician website preview"
             },
             {
               title: "Landscapers",
-              description: "Sleek mobile galleries and inquiry forms designed to convert local homeowners fast."
+              description: "Sleek mobile galleries and inquiry forms designed to convert local homeowners fast.",
+              image: "photo://landscaping team creating modern garden patio and lawn",
+              imageAlt: "Landscaping business website preview"
             },
             {
               title: "Contractors",
               description: "High-impact portfolio sites that highlight past work and generate steady estimate requests.",
+              image: "photo://construction contractor holding digital tablet on modern building site",
+              imageAlt: "General contractor portfolio website preview",
               button: {
                 text: "Start your build",
                 href: "#pricing"
