@@ -5,7 +5,13 @@ import { twMerge } from "tailwind-merge";
 
 const cn = (...inputs: ClassValue[]) => twMerge(clsx(inputs));
 
-type Service = { title: string; description?: string; button?: { text: string; href: string } };
+type Service = {
+  title: string;
+  description?: string;
+  image?: string;
+  imageAlt?: string;
+  button?: { text: string; href: string };
+};
 
 type ServicesGhostListProps = {
   tag?: string;
@@ -25,21 +31,49 @@ const ServiceRow = ({ item, index }: { item: Service; index: number }) => {
 
   return (
     <li ref={ref} className="border-b border-foreground/15 py-[clamp(1rem,1.7vw,1.5rem)]">
-      <div className="flex items-baseline gap-[clamp(0.75rem,1.4vw,1.25rem)]">
-        <p className="w-[2ch] shrink-0 font-mono text-[length:var(--text-label)] leading-[1.15] text-muted-foreground">{String(index + 1).padStart(2, "0")}</p>
-        <motion.h3
-          style={reduce ? undefined : { opacity: solid }}
-          className="min-w-0 text-[length:min(var(--text-h1),11cqi)] leading-[1.05] tracking-[-0.06em] [overflow-wrap:anywhere]"
-        >
-          {item.title}
-        </motion.h3>
+      <div className="flex flex-col gap-3 md:flex-row md:items-center md:justify-between">
+        <div className="flex items-baseline gap-[clamp(0.75rem,1.4vw,1.25rem)]">
+          <p className="w-[2ch] shrink-0 font-mono text-[length:var(--text-label)] leading-[1.15] text-muted-foreground">{String(index + 1).padStart(2, "0")}</p>
+          <motion.h3
+            style={reduce ? undefined : { opacity: solid }}
+            className="min-w-0 text-[length:min(var(--text-h1),11cqi)] leading-[1.05] tracking-[-0.06em] [overflow-wrap:anywhere]"
+          >
+            {item.title}
+          </motion.h3>
+        </div>
+
+        {item.image && (
+          <motion.div
+            style={reduce ? undefined : { opacity: detail }}
+            className="hidden md:block shrink-0 overflow-hidden rounded-lg border border-white/10"
+          >
+            <img
+              src={item.image}
+              alt={item.imageAlt ?? item.title}
+              className="h-16 w-28 object-cover transition-transform duration-300 hover:scale-105"
+            />
+          </motion.div>
+        )}
       </div>
-      {(item.description || item.button) && (
+
+      {(item.description || item.button || item.image) && (
         <motion.div
           style={reduce ? undefined : { opacity: detail, y: rise }}
-          className="mt-3 flex flex-col items-start gap-4 pl-[calc(2ch+clamp(0.75rem,1.4vw,1.25rem))] lg:flex-row lg:items-baseline lg:justify-between lg:gap-[var(--gap)]"
+          className="mt-3 flex flex-col items-start gap-4 pl-[calc(2ch+clamp(0.75rem,1.4vw,1.25rem))] lg:flex-row lg:items-center lg:justify-between lg:gap-[var(--gap)]"
         >
-          {item.description && <p className="max-w-[30em] text-[length:var(--text-body)] leading-[1.45] text-muted-foreground">{item.description}</p>}
+          <div className="flex items-center gap-4">
+            {item.image && (
+              <div className="block md:hidden shrink-0 overflow-hidden rounded-lg border border-white/10">
+                <img
+                  src={item.image}
+                  alt={item.imageAlt ?? item.title}
+                  className="h-14 w-24 object-cover"
+                />
+              </div>
+            )}
+            {item.description && <p className="max-w-[30em] text-[length:var(--text-body)] leading-[1.45] text-muted-foreground">{item.description}</p>}
+          </div>
+
           {item.button && (
             <a href={item.button.href} className="btn-link shrink-0 gap-3">
               <p className="whitespace-nowrap">{item.button.text}</p>

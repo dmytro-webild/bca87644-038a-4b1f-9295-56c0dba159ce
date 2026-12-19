@@ -85,23 +85,33 @@ export default function HomePage() {
           items={[
             {
               title: "Plumbers",
-              description: "High-conversion sites engineered for local search dominance and quick emergency calls."
+              description: "High-conversion sites engineered for local search dominance and quick emergency calls.",
+              image: "https://img.b2bpic.net/free-photo/full-shot-man-holding-glass_23-2149535122.jpg",
+              imageAlt: "Full shot man holding glass"
             },
             {
               title: "Roofers",
-              description: "Lead-capturing layouts optimized for booking estimates directly from mobile devices."
+              description: "Lead-capturing layouts optimized for booking estimates directly from mobile devices.",
+              image: "https://img.b2bpic.net/free-photo/man-working-roof-medium-shot_23-2149343644.jpg",
+              imageAlt: "Man working on roof medium shot"
             },
             {
               title: "HVAC & Electrical",
-              description: "Mobile-fast interfaces to ensure your clients reach you when they need help immediately."
+              description: "Mobile-fast interfaces to ensure your clients reach you when they need help immediately.",
+              image: "https://img.b2bpic.net/free-photo/smiling-teenager-standing-with-her-skateboard_1140-227.jpg",
+              imageAlt: "Smiling teenager standing with her skateboard"
             },
             {
               title: "Landscapers",
-              description: "Sleek mobile galleries and inquiry forms designed to convert local homeowners fast."
+              description: "Sleek mobile galleries and inquiry forms designed to convert local homeowners fast.",
+              image: "https://img.b2bpic.net/free-photo/businesswoman-suit-walking-city-going-work-with-laptop-documents-corporate-people_1258-194039.jpg",
+              imageAlt: "Businesswoman in suit walking in city going to work with laptop and documents corporate people"
             },
             {
               title: "Contractors",
               description: "High-impact portfolio sites that highlight past work and generate steady estimate requests.",
+              image: "https://img.b2bpic.net/free-photo/man-working-mdf-boards-warehouse_23-2149384861.jpg",
+              imageAlt: "Man working in a mdf boards warehouse",
               button: {
                 text: "Start your build",
                 href: "#pricing"

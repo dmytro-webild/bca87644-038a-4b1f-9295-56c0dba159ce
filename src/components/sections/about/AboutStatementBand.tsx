@@ -87,6 +87,43 @@ const AboutStatementBand = ({
           ))}
         </motion.h2>
         <div className="mt-[clamp(1.5rem,3vw,3rem)] grid gap-[clamp(1.5rem,3vw,3rem)] lg:grid-cols-12 lg:gap-[var(--gap)]">
+          <motion.div
+            initial={reduce ? false : { opacity: 0, y: 24 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: slow, ease, delay: 0.1 }}
+            className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:col-span-7"
+          >
+            <div className="group relative overflow-hidden rounded-xl border border-white/10 bg-card p-3">
+              <div className="relative aspect-[16/10] overflow-hidden rounded-lg">
+                <img
+                  src="https://img.b2bpic.net/free-photo/high-angle-hand-holding-smartphone_23-2149930146.jpg"
+                  alt="High angle hand holding smartphone"
+                  className="size-full object-cover transition-transform duration-500 group-hover:scale-105"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />
+                <span className="absolute bottom-2 left-3 font-mono text-[11px] font-semibold text-accent uppercase tracking-wider">
+                  Mobile Optimized
+                </span>
+              </div>
+              <p className="mt-2.5 font-mono text-xs font-medium text-foreground">75% of your customers visit on phone</p>
+            </div>
+            <div className="group relative overflow-hidden rounded-xl border border-white/10 bg-card p-3">
+              <div className="relative aspect-[16/10] overflow-hidden rounded-lg">
+                <img
+                  src="https://img.b2bpic.net/free-photo/startup-team-disappointed-after-watching-stock-exchange-valuation-decline_482257-119774.jpg"
+                  alt="Startup team disappointed after watching stock exchange valuation decline"
+                  className="size-full object-cover transition-transform duration-500 group-hover:scale-105"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />
+                <span className="absolute bottom-2 left-3 font-mono text-[11px] font-semibold text-accent uppercase tracking-wider">
+                  48-Hour Delivery
+                </span>
+              </div>
+              <p className="mt-2.5 font-mono text-xs font-medium text-foreground">Engineered for immediate client calls</p>
+            </div>
+          </motion.div>
+
           {(description || button) && (
             <motion.div
               initial={reduce ? false : { opacity: 0, y: 24 }}

@@ -86,7 +86,7 @@ const HeroShapeSplit = ({
   return (
     <section
       aria-label={ariaLabel ?? "Intro"}
-      className={cn("relative overflow-x-clip bg-[#090b10] text-[#eef0f3] py-12 lg:py-16", className)}
+      className={cn("relative overflow-x-clip bg-[#020305] text-[#eef0f3] py-12 lg:py-16", className)}
     >
       <div className="relative mx-auto flex min-h-[90svh] w-[var(--container)] flex-col justify-center pb-[clamp(3rem,8svh,5rem)] pt-[clamp(5.5rem,12svh,8rem)]">
         <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-12">
@@ -158,10 +158,10 @@ const HeroShapeSplit = ({
                 fog={1}
                 followPointer={true}
                 className="w-full"
-                surfaceClassName="rounded-2xl border border-white/15 bg-[#101420]/95 p-6 lg:p-8 backdrop-blur-xl shadow-2xl"
+                surfaceClassName="rounded-2xl border border-white/10 bg-[#06080e]/95 p-6 lg:p-8 backdrop-blur-xl shadow-2xl"
               >
                 {/* Dashboard content */}
-                <div className="flex flex-col gap-6">
+                <div className="flex flex-col gap-5">
                   {/* Dashboard Header Bar */}
                   <div className="flex flex-wrap items-center justify-between gap-4 border-b border-white/10 pb-4">
                     <div className="flex items-center gap-3">
@@ -176,6 +176,28 @@ const HeroShapeSplit = ({
                     <div className="inline-flex items-center gap-2 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-3 py-1 font-mono text-[11px] text-emerald-400">
                       <span className="h-1.5 w-1.5 rounded-full bg-emerald-400 animate-pulse" />
                       Live Build System
+                    </div>
+                  </div>
+
+                  {/* Visual Live Mobile Preview Banner */}
+                  <div className="relative overflow-hidden rounded-xl border border-white/10 bg-black/60 p-3">
+                    <div className="flex items-center gap-4">
+                      <div className="relative h-24 w-36 shrink-0 overflow-hidden rounded-lg border border-white/10">
+                        <img
+                          src="https://img.b2bpic.net/free-photo/young-builder-woman-construction-uniform-safety-helmet-showing-smartphone-pointing-with-index-finger-it-smiling-cheerfully-standing-orange-wall_141793-62248.jpg"
+                          alt="Young builder woman in construction uniform and safety helmet showing smartphone pointing with index finger at it smilin"
+                          className="h-full w-full object-cover"
+                        />
+                        <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent" />
+                        <span className="absolute bottom-1 left-1.5 font-mono text-[9px] font-medium text-emerald-400">
+                          ✓ Live Preview
+                        </span>
+                      </div>
+                      <div className="flex flex-col justify-center">
+                        <span className="font-mono text-[10px] uppercase tracking-wider text-accent font-semibold">Client Site Build</span>
+                        <h4 className="font-[family-name:var(--font-heading)] text-sm font-semibold text-white">High-Converting Mobile Layouts</h4>
+                        <p className="mt-1 font-mono text-[10px] text-white/60">Engineered for immediate calls & estimate requests</p>
+                      </div>
                     </div>
                   </div>
 

@@ -28,38 +28,38 @@ interface LiquidGlassCarouselProps {
 
 const defaultItems: LiquidGlassItem[] = [
   {
-    image: "https://img.b2bpic.net/free-vector/colored-flat-water-filter-illustration_1284-56224.jpg",
+    image: "https://img.b2bpic.net/free-photo/man-kneeling-down-touching-sink-inspecting-pipes_259150-58251.jpg",
     title: "Plumbing Services",
     subtitle: "Emergency & Local Search Dominance",
-    alt: "Colored flat water filter illustration",
+    alt: "Man kneeling down touching sink inspecting pipes",
     href: "#pricing",
   },
   {
-    image: "https://img.b2bpic.net/free-photo/long-shot-men-working-together-roof_23-2149343674.jpg",
+    image: "https://img.b2bpic.net/free-photo/long-shot-man-with-helmet-sitting-roof_23-2149343711.jpg",
     title: "Roofing Specialists",
     subtitle: "Instant Mobile Estimate Lead Capture",
-    alt: "Long shot men working together on roof",
+    alt: "Long shot man with helmet sitting on roof",
     href: "#pricing",
   },
   {
-    image: "https://images.pexels.com/photos/3184291/pexels-photo-3184291.jpeg?auto=compress&cs=tinysrgb&w=1920",
+    image: "https://img.b2bpic.net/free-photo/young-loader-showing-gun-gesture-winking-eye-uniform-front-view_176474-21428.jpg",
     title: "HVAC & Electrical",
     subtitle: "Mobile Fast Emergency Call Interface",
-    alt: "hvac electrical service website on smartphone",
+    alt: "Young loader showing gun gesture and winking eye in uniform front view.",
     href: "#pricing",
   },
   {
-    image: "https://img.b2bpic.net/free-photo/floral-print-hand-gloves-black-dirt-succulent-plants-gardening-equipments-wooden-desk_23-2148044544.jpg",
+    image: "https://img.b2bpic.net/free-photo/gardeners-greenhouse-are-working-guy-girl-aprons-plant-care_1157-47094.jpg",
     title: "Landscaping & Lawn",
     subtitle: "High-Converting Portfolio Galleries",
-    alt: "Floral print hand gloves; black dirt; succulent plants and gardening equipments over wooden desk",
+    alt: "Gardeners in greenhouse are working. Guy and girl in aprons. Plant care.",
     href: "#pricing",
   },
   {
-    image: "https://img.b2bpic.net/free-photo/engineering-guy-working-about-project-construction-site_53876-30161.jpg",
+    image: "https://img.b2bpic.net/free-photo/construction-worker-with-document-plan-working-inside-building-construction-site_1150-21892.jpg",
     title: "General Contractors",
     subtitle: "48-Hour High-Impact Mobile Build",
-    alt: "Engineering guy working about the project at construction site",
+    alt: "Construction worker with document, plan working for the inside building construction site.",
     href: "#pricing",
   },
 ];
@@ -204,7 +204,7 @@ const backgroundOf = (element: HTMLElement) => {
     if (color && color !== "transparent" && color !== "rgba(0, 0, 0, 0)") return color;
     node = node.parentElement;
   }
-  return "#eef0f3";
+  return "#020305";
 };
 
 const LiquidGlassCarousel = ({
