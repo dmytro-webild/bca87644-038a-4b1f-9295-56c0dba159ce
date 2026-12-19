@@ -28,38 +28,38 @@ interface LiquidGlassCarouselProps {
 
 const defaultItems: LiquidGlassItem[] = [
   {
-    image: "photo://modern plumbing company mobile website design",
+    image: "https://img.b2bpic.net/free-vector/colored-flat-water-filter-illustration_1284-56224.jpg",
     title: "Plumbing Services",
     subtitle: "Emergency & Local Search Dominance",
-    alt: "Plumbing service mobile website",
+    alt: "Colored flat water filter illustration",
     href: "#pricing",
   },
   {
-    image: "photo://roofing contractor mobile website portfolio",
+    image: "https://img.b2bpic.net/free-photo/long-shot-men-working-together-roof_23-2149343674.jpg",
     title: "Roofing Specialists",
     subtitle: "Instant Mobile Estimate Lead Capture",
-    alt: "Roofing contractor mobile website",
+    alt: "Long shot men working together on roof",
     href: "#pricing",
   },
   {
-    image: "photo://hvac electrical service website on smartphone",
+    image: "https://images.pexels.com/photos/3184291/pexels-photo-3184291.jpeg?auto=compress&cs=tinysrgb&w=1920",
     title: "HVAC & Electrical",
     subtitle: "Mobile Fast Emergency Call Interface",
-    alt: "HVAC contractor mobile website",
+    alt: "hvac electrical service website on smartphone",
     href: "#pricing",
   },
   {
-    image: "photo://landscaping company mobile site showcase",
+    image: "https://img.b2bpic.net/free-photo/floral-print-hand-gloves-black-dirt-succulent-plants-gardening-equipments-wooden-desk_23-2148044544.jpg",
     title: "Landscaping & Lawn",
     subtitle: "High-Converting Portfolio Galleries",
-    alt: "Landscaping service mobile website",
+    alt: "Floral print hand gloves; black dirt; succulent plants and gardening equipments over wooden desk",
     href: "#pricing",
   },
   {
-    image: "photo://construction contractor website demo on phone",
+    image: "https://img.b2bpic.net/free-photo/engineering-guy-working-about-project-construction-site_53876-30161.jpg",
     title: "General Contractors",
     subtitle: "48-Hour High-Impact Mobile Build",
-    alt: "General contractor website",
+    alt: "Engineering guy working about the project at construction site",
     href: "#pricing",
   },
 ];
