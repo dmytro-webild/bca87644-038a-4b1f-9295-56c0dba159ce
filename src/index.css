@@ -10,16 +10,16 @@
 
 /* webild:theme-ai */
 :root {
-  --primary-cta: #0f1218;
-  --primary-cta-text: #eef0f3;
-  --secondary-cta: #e1e5ea;
-  --secondary-cta-text: #0f1218;
-  --background-accent: #2447d6;
+  --primary-cta: #fefefe;
+  --primary-cta-text: #000000;
+  --secondary-cta: #141414;
+  --secondary-cta-text: #fefefe;
+  --background-accent: #3d6bff;
 
   --btn-hover: #eef0f3;
-  --background: #eef0f3;
-  --foreground: #0f1218;
-  --card: #e1e5ea;
+  --background: #000000;
+  --foreground: #fefefe;
+  --card: #141414;
   --card-foreground: var(--foreground);
   --popover: var(--card);
   --popover-foreground: var(--foreground);
@@ -27,20 +27,20 @@
   --primary-foreground: var(--primary-cta-text);
   --secondary: var(--secondary-cta);
   --secondary-foreground: var(--secondary-cta-text);
-  --muted: #e1e5ea;
-  --muted-foreground: #535a66;
+  --muted: #141414;
+  --muted-foreground: #9a9a9a;
   --accent: var(--background-accent);
-  --accent-foreground: #ffffff;
-  --deep: #e6e9ee;
-  --deep-foreground: #0f1218;
+  --accent-foreground: #000000;
+  --deep: #000000;
+  --deep-foreground: #fefefe;
   --destructive: #e5484d;
   --destructive-foreground: #161616;
-  --border: #d0d5dd;
+  --border: #1e1e1e;
   --input: #333333;
   --ring: var(--primary-cta);
-  --tint-1: #a3b3ee;
-  --tint-2: #c6d1f5;
-  --tint-3: #dae1f6;
+  --tint-1: #1f3680;
+  --tint-2: #152559;
+  --tint-3: #0c1533;
   --glow: #8ea5f2;
   --glass: #f8f9fb;
   --accent-glass: #2447d6e8;
@@ -396,15 +396,15 @@
 [data-tone="deep"] {
   --background: var(--deep);
   --foreground: var(--deep-foreground);
-  --card: #e1e5ea;
+  --card: #141414;
   --card-foreground: var(--deep-foreground);
   --primary: var(--deep-foreground);
   --primary-foreground: var(--deep);
   --secondary: #e1e5ea;
   --secondary-foreground: var(--deep-foreground);
-  --muted: #e1e5ea;
-  --muted-foreground: #535a66;
-  --border: #d0d5dd;
+  --muted: #141414;
+  --muted-foreground: #9a9a9a;
+  --border: #1e1e1e;
   --input: color-mix(in srgb, var(--deep-foreground) 30%, var(--deep));
   --ring: var(--deep-foreground);
   background-color: var(--background);
