@@ -28,38 +28,38 @@ interface LiquidGlassCarouselProps {
 
 const defaultItems: LiquidGlassItem[] = [
   {
-    image: "photo://plumbing contractor fixing water pipes under kitchen sink",
+    image: "https://img.b2bpic.net/free-photo/man-kneeling-down-touching-sink-inspecting-pipes_259150-58251.jpg",
     title: "Plumbing Services",
     subtitle: "Emergency & Local Search Dominance",
-    alt: "Plumbing contractor fixing water pipes",
+    alt: "Man kneeling down touching sink inspecting pipes",
     href: "#pricing",
   },
   {
-    image: "photo://roofing team installing shingles on modern home roof",
+    image: "https://img.b2bpic.net/free-photo/long-shot-man-with-helmet-sitting-roof_23-2149343711.jpg",
     title: "Roofing Specialists",
     subtitle: "Instant Mobile Estimate Lead Capture",
-    alt: "Roofing specialists working on a house roof",
+    alt: "Long shot man with helmet sitting on roof",
     href: "#pricing",
   },
   {
-    image: "photo://hvac technician servicing central air conditioner unit",
+    image: "https://img.b2bpic.net/free-photo/young-loader-showing-gun-gesture-winking-eye-uniform-front-view_176474-21428.jpg",
     title: "HVAC & Electrical",
     subtitle: "Mobile Fast Emergency Call Interface",
-    alt: "HVAC technician servicing AC unit",
+    alt: "Young loader showing gun gesture and winking eye in uniform front view.",
     href: "#pricing",
   },
   {
-    image: "photo://landscaping team creating modern garden patio and lawn",
+    image: "https://img.b2bpic.net/free-photo/gardeners-greenhouse-are-working-guy-girl-aprons-plant-care_1157-47094.jpg",
     title: "Landscaping & Lawn",
     subtitle: "High-Converting Portfolio Galleries",
-    alt: "Landscaping team designing garden and lawn",
+    alt: "Gardeners in greenhouse are working. Guy and girl in aprons. Plant care.",
     href: "#pricing",
   },
   {
-    image: "photo://construction contractor holding digital tablet on modern building site",
+    image: "https://img.b2bpic.net/free-photo/construction-worker-with-document-plan-working-inside-building-construction-site_1150-21892.jpg",
     title: "General Contractors",
     subtitle: "48-Hour High-Impact Mobile Build",
-    alt: "Construction contractor on site with tablet",
+    alt: "Construction worker with document, plan working for the inside building construction site.",
     href: "#pricing",
   },
 ];
