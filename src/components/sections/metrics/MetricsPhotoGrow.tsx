@@ -65,8 +65,8 @@ const MetricCell = ({ item, index, count, hold, live }: { item: Metric; index: n
 const MetricsPhotoGrow = ({
   tag = "06 / In numbers",
   title = "Fourteen years of sharp ideas.",
-  imageSrc = "https://images.pexels.com/photos/3184291/pexels-photo-3184291.jpeg?auto=compress&cs=tinysrgb&w=1920",
-  imageAlt = "",
+  imageSrc = "https://img.b2bpic.net/free-photo/medium-shot-people-discussing-traveling_23-2149080795.jpg",
+  imageAlt = "Medium shot people discussing traveling",
   items = defaults,
   ariaLabel,
   className,
