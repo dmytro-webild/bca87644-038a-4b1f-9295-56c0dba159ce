@@ -1,6 +1,7 @@
 import HeroShapeSplit from "@/components/sections/hero/HeroShapeSplit";
 import AboutStatementBand from "@/components/sections/about/AboutStatementBand";
 import ServicesGhostList from "@/components/sections/features/ServicesGhostList";
+import LiquidGlassCarousel from "@/components/library/osmo/sliders/LiquidGlassCarousel";
 import MetricsPhotoGrow from "@/components/sections/metrics/MetricsPhotoGrow";
 import PricingScopeColumns from "@/components/sections/pricing/PricingScopeColumns";
 import FaqHairlineIndex from "@/components/sections/faq/FaqHairlineIndex";
@@ -108,6 +109,14 @@ export default function HomePage() {
             }
           ]}
           description="We specialize in service businesses that rely on their phones ringing."
+        />
+      </div>
+
+      <div id="showcase" data-webild-section="LiquidGlassCarousel" data-webild-section-id="LiquidGlassCarousel-1" data-section="showcase" className="relative z-[45]">
+        <LiquidGlassCarousel
+          tag="03 / SHOWCASE"
+          title="Work Engineered to Convert"
+          description="Photos bend and split into colour as they slide through our glass lens visual showcase."
         />
       </div>
 
