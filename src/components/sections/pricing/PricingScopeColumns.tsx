@@ -123,8 +123,8 @@ const PricingScopeColumns = ({
               >
                 <div className="mb-4 overflow-hidden rounded-xl border border-white/10 aspect-[16/7]">
                   <img
-                    src="photo://happy small business owner contractor checking smartphone website"
-                    alt="Satisfied small business owner"
+                    src="https://img.b2bpic.net/free-photo/annoyed-adult-builder-man-uniform-holds-clipboard-talks-phone-isolated-pink-wall_141793-65900.jpg"
+                    alt="Annoyed adult builder man in uniform holds clipboard and talks on phone isolated on pink wall"
                     className="size-full object-cover"
                   />
                 </div>
