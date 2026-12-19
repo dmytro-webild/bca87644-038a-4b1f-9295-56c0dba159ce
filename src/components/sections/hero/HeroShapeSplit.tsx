@@ -184,8 +184,8 @@ const HeroShapeSplit = ({
                     <div className="flex items-center gap-4">
                       <div className="relative h-24 w-36 shrink-0 overflow-hidden rounded-lg border border-white/10">
                         <img
-                          src="photo://smartphone showing mobile website design for plumbing contractor"
-                          alt="Mobile website preview for trade service business"
+                          src="https://img.b2bpic.net/free-photo/young-builder-woman-construction-uniform-safety-helmet-showing-smartphone-pointing-with-index-finger-it-smiling-cheerfully-standing-orange-wall_141793-62248.jpg"
+                          alt="Young builder woman in construction uniform and safety helmet showing smartphone pointing with index finger at it smilin"
                           className="h-full w-full object-cover"
                         />
                         <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent" />
