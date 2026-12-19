@@ -97,8 +97,8 @@ const AboutStatementBand = ({
             <div className="group relative overflow-hidden rounded-xl border border-white/10 bg-card p-3">
               <div className="relative aspect-[16/10] overflow-hidden rounded-lg">
                 <img
-                  src="photo://mobile website design interface on modern smartphone"
-                  alt="Mobile responsive site design preview"
+                  src="https://img.b2bpic.net/free-photo/high-angle-hand-holding-smartphone_23-2149930146.jpg"
+                  alt="High angle hand holding smartphone"
                   className="size-full object-cover transition-transform duration-500 group-hover:scale-105"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />
@@ -111,8 +111,8 @@ const AboutStatementBand = ({
             <div className="group relative overflow-hidden rounded-xl border border-white/10 bg-card p-3">
               <div className="relative aspect-[16/10] overflow-hidden rounded-lg">
                 <img
-                  src="photo://web agency team working on high conversion website design"
-                  alt="Delta Studio design process"
+                  src="https://img.b2bpic.net/free-photo/startup-team-disappointed-after-watching-stock-exchange-valuation-decline_482257-119774.jpg"
+                  alt="Startup team disappointed after watching stock exchange valuation decline"
                   className="size-full object-cover transition-transform duration-500 group-hover:scale-105"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />
